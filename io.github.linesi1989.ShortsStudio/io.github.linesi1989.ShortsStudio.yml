@@ -1,0 +1,21 @@
+app-id: io.github.linesi1989.ShortsStudio
+runtime: org.kde.Platform
+runtime-version: '5.15-23.08'
+sdk: org.kde.Sdk
+command: shorts-studio
+finish-args:
+  - --share=network
+  - --filesystem=home
+modules:
+  - name: leora-shorts-studio
+    buildsystem: simple
+    build-commands:
+      - ar x leora-shorts-studio_1.0.0_all.deb
+      - tar -xf data.tar.* -C /app --strip-components=1
+      - install -Dm644 io.github.linesi1989.ShortsStudio.metainfo.xml /app/share/metainfo/io.github.linesi1989.ShortsStudio.metainfo.xml
+    sources:
+      - type: file
+        url: https://github.com/Linesi1989/LeoraOS-Web/releases/download/v1.0.0-flowers-gate/leora-shorts-studio_1.0.0_all.deb
+        sha256: b39a3c9f1c87bab977398393098bd63b2b85f1e8156561e94556b2de6bee9548
+      - type: file
+        path: io.github.linesi1989.ShortsStudio.metainfo.xml
