@@ -1,0 +1,24 @@
+app-id: io.github.linesi1989.AitanaOS
+runtime: org.kde.Platform
+runtime-version: '5.15-23.08'
+sdk: org.kde.Sdk
+command: leora-aitana
+finish-args:
+  - --share=ipc
+  - --socket=fallback-x11
+  - --socket=wayland
+  - --socket=pulseaudio
+  - --share=network
+modules:
+  - name: leora-aitana
+    buildsystem: simple
+    build-commands:
+      - ar x leora-aitana_1.0.0_all.deb
+      - tar -xf data.tar.* -C /app --strip-components=1
+      - install -Dm644 io.github.linesi1989.AitanaOS.metainfo.xml /app/share/metainfo/io.github.linesi1989.AitanaOS.metainfo.xml
+    sources:
+      - type: file
+        url: https://github.com/Linesi1989/LeoraOS-Web/releases/download/v1.0.0-flowers-gate/leora-aitana_1.0.0_all.deb
+        sha256: 8e77e249bc07f7dfbf2c957ba4f81f22ba12cf7476c112c0f13cbe9c78237d60
+      - type: file
+        path: io.github.linesi1989.AitanaOS.metainfo.xml
