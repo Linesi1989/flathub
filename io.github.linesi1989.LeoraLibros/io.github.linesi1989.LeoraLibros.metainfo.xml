@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.linesi1989.LeoraLibros</id>
+  <name>LeoraLibros</name>
+  <summary>Liquid Glass library and reader for eBooks, PDFs, and comics with Cast support</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <developer id="io.github.linesi1989">
+    <name>Hollman Leonardo Ballen Atencia (LeoraOS)</name>
+  </developer>
+  <description>
+    <p>LeoraLibros organizes and reads your digital books, PDFs, and comics in a distraction-free Liquid Glass interface.</p>
+  </description>
+  <launchable type="desktop-id">leora-libros.desktop</launchable>
+  <url type="homepage">https://linesi1989.github.io/LeoraOS-Web</url>
+  <url type="vcs-browser">https://github.com/Linesi1989</url>
+  <content_rating type="oars-1.1" />
+  <keywords>
+    <keyword>ebooks</keyword>
+    <keyword>reader</keyword>
+    <keyword>pdf</keyword>
+    <keyword>library</keyword>
+  </keywords>
+  <releases>
+    <release version="1.0.0" date="2026-12-29">
+      <description>
+        <p>Official release v1.0.0 of LeoraLibros (LeoraOS 1 Flowers Gate LTS).</p>
+      </description>
+    </release>
+  </releases>
+</component>

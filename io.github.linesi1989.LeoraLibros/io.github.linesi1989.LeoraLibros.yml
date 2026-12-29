@@ -1,0 +1,23 @@
+app-id: io.github.linesi1989.LeoraLibros
+runtime: org.kde.Platform
+runtime-version: '5.15-23.08'
+sdk: org.kde.Sdk
+command: leora-libros
+finish-args:
+  - --share=ipc
+  - --socket=fallback-x11
+  - --socket=wayland
+  - --filesystem=home:ro
+modules:
+  - name: leora-libros
+    buildsystem: simple
+    build-commands:
+      - ar x leora-libros_1.0.0_all.deb
+      - tar -xf data.tar.* -C /app --strip-components=1
+      - install -Dm644 io.github.linesi1989.LeoraLibros.metainfo.xml /app/share/metainfo/io.github.linesi1989.LeoraLibros.metainfo.xml
+    sources:
+      - type: file
+        url: https://github.com/Linesi1989/LeoraOS-Web/releases/download/v1.0.0-flowers-gate/leora-libros_1.0.0_all.deb
+        sha256: 6f9dee1141b3403b04064d3f4ecc49d638e81c3a819878ea1a4169870353b3f9
+      - type: file
+        path: io.github.linesi1989.LeoraLibros.metainfo.xml
