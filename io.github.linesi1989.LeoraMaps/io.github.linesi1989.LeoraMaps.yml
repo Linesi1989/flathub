@@ -1,0 +1,24 @@
+app-id: io.github.linesi1989.LeoraMaps
+runtime: org.kde.Platform
+runtime-version: '5.15-23.08'
+sdk: org.kde.Sdk
+command: leora-maps
+finish-args:
+  - --share=ipc
+  - --socket=fallback-x11
+  - --socket=wayland
+  - --share=network
+  - --device=dri
+modules:
+  - name: leora-maps
+    buildsystem: simple
+    build-commands:
+      - ar x leora-maps_1.0.0_all.deb
+      - tar -xf data.tar.* -C /app --strip-components=1
+      - install -Dm644 io.github.linesi1989.LeoraMaps.metainfo.xml /app/share/metainfo/io.github.linesi1989.LeoraMaps.metainfo.xml
+    sources:
+      - type: file
+        url: https://github.com/Linesi1989/LeoraOS-Web/releases/download/v1.0.0-flowers-gate/leora-maps_1.0.0_all.deb
+        sha256: f20dc054bd6037099525359918f84778095f77986d261569bc0d2f413717e41b
+      - type: file
+        path: io.github.linesi1989.LeoraMaps.metainfo.xml
