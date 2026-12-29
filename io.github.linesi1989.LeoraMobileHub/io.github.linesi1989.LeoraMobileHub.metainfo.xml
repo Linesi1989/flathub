@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.linesi1989.LeoraMobileHub</id>
+  <name>Leora Mobile Hub</name>
+  <summary>LAN Continuity bridge connecting Android phones and tablets with your Linux PC</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <developer id="io.github.linesi1989">
+    <name>Hollman Leonardo Ballen Atencia (LeoraOS)</name>
+  </developer>
+  <description>
+    <p>Connect Android devices to your Linux PC over Wi-Fi with Universal Clipboard, LeoraDrop file sharing, Handoff links, and media remote controls.</p>
+  </description>
+  <launchable type="desktop-id">leora-mobile-hub.desktop</launchable>
+  <url type="homepage">https://linesi1989.github.io/LeoraOS-Web</url>
+  <url type="vcs-browser">https://github.com/Linesi1989</url>
+  <content_rating type="oars-1.1" />
+  <keywords>
+    <keyword>android</keyword>
+    <keyword>continuity</keyword>
+    <keyword>clipboard</keyword>
+    <keyword>leoraos</keyword>
+  </keywords>
+  <releases>
+    <release version="1.0.0" date="2026-12-29">
+      <description>
+        <p>Official release v1.0.0 of Leora Mobile Hub (LeoraOS 1 Flowers Gate LTS).</p>
+      </description>
+    </release>
+  </releases>
+</component>
