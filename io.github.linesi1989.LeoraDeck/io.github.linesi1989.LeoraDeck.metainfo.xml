@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.linesi1989.LeoraDeck</id>
+  <name>LeoraDeck</name>
+  <summary>Local Wi-Fi Stream Deck connecting your Android phone to Linux actions and media</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <developer id="io.github.linesi1989">
+    <name>Hollman Leonardo Ballen Atencia (LeoraOS)</name>
+  </developer>
+  <description>
+    <p>Turn your Android phone into a responsive LAN Stream Deck to control media, shortcuts, and live system approvals on Linux.</p>
+  </description>
+  <launchable type="desktop-id">leora-deck.desktop</launchable>
+  <url type="homepage">https://linesi1989.github.io/LeoraOS-Web</url>
+  <url type="vcs-browser">https://github.com/Linesi1989</url>
+  <content_rating type="oars-1.1" />
+  <keywords>
+    <keyword>streamdeck</keyword>
+    <keyword>remote</keyword>
+    <keyword>android</keyword>
+    <keyword>automation</keyword>
+  </keywords>
+  <releases>
+    <release version="1.0.0" date="2026-12-29">
+      <description>
+        <p>Official release v1.0.0 of LeoraDeck (LeoraOS 1 Flowers Gate LTS).</p>
+      </description>
+    </release>
+  </releases>
+</component>
