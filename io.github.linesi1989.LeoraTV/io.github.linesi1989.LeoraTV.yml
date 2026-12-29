@@ -1,0 +1,25 @@
+app-id: io.github.linesi1989.LeoraTV
+runtime: org.kde.Platform
+runtime-version: '5.15-23.08'
+sdk: org.kde.Sdk
+command: leora-tv
+finish-args:
+  - --share=ipc
+  - --socket=fallback-x11
+  - --socket=wayland
+  - --socket=pulseaudio
+  - --share=network
+  - --device=dri
+modules:
+  - name: leora-tv
+    buildsystem: simple
+    build-commands:
+      - ar x leora-tv_1.0.0_all.deb
+      - tar -xf data.tar.* -C /app --strip-components=1
+      - install -Dm644 io.github.linesi1989.LeoraTV.metainfo.xml /app/share/metainfo/io.github.linesi1989.LeoraTV.metainfo.xml
+    sources:
+      - type: file
+        url: https://github.com/Linesi1989/LeoraOS-Web/releases/download/v1.0.0-flowers-gate/leora-tv_1.0.0_all.deb
+        sha256: be5098e31753aa2e1a7e6a77332321fe5639abda3d494cce48723a2e9b144360
+      - type: file
+        path: io.github.linesi1989.LeoraTV.metainfo.xml
