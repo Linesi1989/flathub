@@ -1,0 +1,23 @@
+app-id: io.github.linesi1989.LeoraNotas
+runtime: org.kde.Platform
+runtime-version: '5.15-23.08'
+sdk: org.kde.Sdk
+command: leora-notas
+finish-args:
+  - --share=ipc
+  - --socket=fallback-x11
+  - --socket=wayland
+  - --filesystem=home
+modules:
+  - name: leora-notas
+    buildsystem: simple
+    build-commands:
+      - ar x leora-notas_1.0.0_all.deb
+      - tar -xf data.tar.* -C /app --strip-components=1
+      - install -Dm644 io.github.linesi1989.LeoraNotas.metainfo.xml /app/share/metainfo/io.github.linesi1989.LeoraNotas.metainfo.xml
+    sources:
+      - type: file
+        url: https://github.com/Linesi1989/LeoraOS-Web/releases/download/v1.0.0-flowers-gate/leora-notas_1.0.0_all.deb
+        sha256: 2fe51a18bc31fc72471e78fcf4e5ca846dbbff8aace998b5470f253caef8bb75
+      - type: file
+        path: io.github.linesi1989.LeoraNotas.metainfo.xml
