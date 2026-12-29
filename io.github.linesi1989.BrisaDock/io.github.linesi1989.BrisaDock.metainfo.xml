@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.linesi1989.BrisaDock</id>
+  <name>BrisaDock</name>
+  <summary>Liquid Glass desktop dock with spring physics, app groups, and live window previews</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <developer id="io.github.linesi1989">
+    <name>Hollman Leonardo Ballen Atencia (LeoraOS)</name>
+  </developer>
+  <description>
+    <p>BrisaDock is a floating multi-monitor Linux dock with Liquid Glass 2.0 styling, 60 FPS spring magnification, app groups, and Smart Hide.</p>
+  </description>
+  <launchable type="desktop-id">leora-brisadock.desktop</launchable>
+  <url type="homepage">https://linesi1989.github.io/LeoraOS-Web</url>
+  <url type="vcs-browser">https://github.com/Linesi1989</url>
+  <content_rating type="oars-1.1" />
+  <keywords>
+    <keyword>dock</keyword>
+    <keyword>launcher</keyword>
+    <keyword>kde</keyword>
+    <keyword>liquid glass</keyword>
+  </keywords>
+  <releases>
+    <release version="1.0.0" date="2026-12-29">
+      <description>
+        <p>Official release v1.0.0 of BrisaDock (LeoraOS 1 Flowers Gate LTS).</p>
+      </description>
+    </release>
+  </releases>
+</component>

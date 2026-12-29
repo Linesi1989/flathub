@@ -1,0 +1,22 @@
+app-id: io.github.linesi1989.BrisaDock
+runtime: org.kde.Platform
+runtime-version: '5.15-23.08'
+sdk: org.kde.Sdk
+command: brisadock-leora
+finish-args:
+  - --share=ipc
+  - --socket=fallback-x11
+  - --socket=wayland
+modules:
+  - name: leora-brisadock
+    buildsystem: simple
+    build-commands:
+      - ar x leora-brisadock_1.0.0_all.deb
+      - tar -xf data.tar.* -C /app --strip-components=1
+      - install -Dm644 io.github.linesi1989.BrisaDock.metainfo.xml /app/share/metainfo/io.github.linesi1989.BrisaDock.metainfo.xml
+    sources:
+      - type: file
+        url: https://github.com/Linesi1989/LeoraOS-Web/releases/download/v1.0.0-flowers-gate/leora-brisadock_1.0.0_all.deb
+        sha256: 7dcb3b7cfd688e37cbf19d7f42517457b15eb0e4649e2c26c7e437204146a7b1
+      - type: file
+        path: io.github.linesi1989.BrisaDock.metainfo.xml
