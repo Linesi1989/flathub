@@ -1,0 +1,25 @@
+app-id: io.github.linesi1989.LeoraMusic
+runtime: org.kde.Platform
+runtime-version: '5.15-23.08'
+sdk: org.kde.Sdk
+command: leora-music
+finish-args:
+  - --share=ipc
+  - --socket=fallback-x11
+  - --socket=wayland
+  - --socket=pulseaudio
+  - --share=network
+  - --filesystem=xdg-music
+modules:
+  - name: leora-music
+    buildsystem: simple
+    build-commands:
+      - ar x leora-music_1.0.0_all.deb
+      - tar -xf data.tar.* -C /app --strip-components=1
+      - install -Dm644 io.github.linesi1989.LeoraMusic.metainfo.xml /app/share/metainfo/io.github.linesi1989.LeoraMusic.metainfo.xml
+    sources:
+      - type: file
+        url: https://github.com/Linesi1989/LeoraOS-Web/releases/download/v1.0.0-flowers-gate/leora-music_1.0.0_all.deb
+        sha256: 5232d0f92046b21cee9bd811f1daef318eff87e776d5f6985d9eb70255ee1ab7
+      - type: file
+        path: io.github.linesi1989.LeoraMusic.metainfo.xml
