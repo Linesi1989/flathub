@@ -1,0 +1,22 @@
+app-id: io.github.linesi1989.LeoraCards
+runtime: org.kde.Platform
+runtime-version: '5.15-23.08'
+sdk: org.kde.Sdk
+command: leora-cards
+finish-args:
+  - --share=ipc
+  - --socket=fallback-x11
+  - --socket=wayland
+modules:
+  - name: leora-cards
+    buildsystem: simple
+    build-commands:
+      - ar x leora-cards_1.0.0_all.deb
+      - tar -xf data.tar.* -C /app --strip-components=1
+      - install -Dm644 io.github.linesi1989.LeoraCards.metainfo.xml /app/share/metainfo/io.github.linesi1989.LeoraCards.metainfo.xml
+    sources:
+      - type: file
+        url: https://github.com/Linesi1989/LeoraOS-Web/releases/download/v1.0.0-flowers-gate/leora-cards_1.0.0_all.deb
+        sha256: 7845c74d82d767f30cf55319d9938fd639e57aa8fc9de93e487b4a87d4c13b23
+      - type: file
+        path: io.github.linesi1989.LeoraCards.metainfo.xml
