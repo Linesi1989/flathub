@@ -1,0 +1,23 @@
+app-id: io.github.linesi1989.LeoraSpotlight
+runtime: org.kde.Platform
+runtime-version: '5.15-23.08'
+sdk: org.kde.Sdk
+command: leora-spotlight
+finish-args:
+  - --share=ipc
+  - --socket=fallback-x11
+  - --socket=wayland
+  - --filesystem=home:ro
+modules:
+  - name: leora-spotlight
+    buildsystem: simple
+    build-commands:
+      - ar x leora-spotlight_1.0.0_all.deb
+      - tar -xf data.tar.* -C /app --strip-components=1
+      - install -Dm644 io.github.linesi1989.LeoraSpotlight.metainfo.xml /app/share/metainfo/io.github.linesi1989.LeoraSpotlight.metainfo.xml
+    sources:
+      - type: file
+        url: https://github.com/Linesi1989/LeoraOS-Web/releases/download/v1.0.0-flowers-gate/leora-spotlight_1.0.0_all.deb
+        sha256: c1bbf8f149b96da0928aac627e820f9e62bfe1a48f1cc1db1a15c0c259a86f1f
+      - type: file
+        path: io.github.linesi1989.LeoraSpotlight.metainfo.xml
